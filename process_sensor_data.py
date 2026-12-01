@@ -27,7 +27,7 @@ print("\n\nMissing values:")
 print(df.isnull().sum())
 
 # Fill missing temperature with average
-df['Temperature'].fillna(df['Temperature'].mean(), inplace=True)
+df['Temperature'] = df['Temperature'].fillna(df['Temperature'].mean())
 print("\nMissing values fixed")
 
 
